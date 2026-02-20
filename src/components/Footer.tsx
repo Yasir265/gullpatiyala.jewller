@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Clock, Instagram, Facebook } from 'lucide-react';
+import { FaTiktok } from 'react-icons/fa';
 
 const Footer = () => {
   return (
@@ -32,6 +33,24 @@ const Footer = () => {
 
                 <Facebook size={18} />
               </a>
+
+              <a
+                 href="https://www.tiktok.com/@g.patiyala.jeweller?_r=1&_t=ZS-93zhL8X9tVh"  
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center text-gold hover:bg-gold hover:text-luxury-black transition-all duration-300"
+                >
+                  <FaTiktok size={18} />
+              </a>
+              <a
+                 href="https://www.tiktok.com/@z.patiyala.jeweller?_r=1&_t=ZS-93zhN1KYIpU"  
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 className="w-10 h-10 rounded-full bg-gold/10 flex items-center justify-center text-gold hover:bg-gold hover:text-luxury-black transition-all duration-300"
+                >
+                  <FaTiktok size={18} />
+              </a>
+
             </div>
           </div>
 
